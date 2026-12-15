@@ -116,9 +116,11 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Trương Đức Phát
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có (trả lời đúng cả 3 câu, hỏi lại đúng 3 câu)
 
-| Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
-| ------------------- | ---------------------------- |
-| <!-- Điền -->       |                              |
+| Câu bạn đọc hỏi lại                                                                                   | Bạn đã sửa gì trên ONE-PAGER                                                                                                                                                                                                                                                                                     |
+| ----------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Giá sàn 5.462 đ tính thế nào, và ngưỡng 54,9% có phải điểm hoà vốn không?                             | Ghi "Sàn: 5.462 đ (= 3 × chi phí)" và "containment ≥ 54,9% (dưới mức này biên lãi gộp tụt dưới 60%, chưa phải hoà vốn)". Người đọc hiểu nhầm 54,9% là hoà vốn: thật ra đó là mức containment để biên còn 60% (price!B34)                                                                                         |
+| 2.100 job/tháng là của 1 trung tâm hay nhiều trung tâm? Trung tâm cỡ vừa có nhiều tin nhắn vậy không? | Ghi rõ "2.100 job hoàn thành mỗi tháng của 1 trung tâm: 3.000 cuộc × 70%". Về quy mô: 3.000 cuộc là số của đề bài A; phần tối và cuối tuần là 1.350 cuộc/tháng, khoảng 45 cuộc mỗi ngày, chưa phải 70–100 như người đọc ước. Đây là giả định sẽ đo thật ở tháng 1 (4-channel.md: đếm tin nhắn tối trước khi lắp) |
+| Chi phí thật 25 triệu và ngân sách CAC 100,3 triệu tính cho 15 trung tâm hay cho 1 trung tâm?         | Ghi rõ "Ngân sách CAC: 100,3 triệu mỗi trung tâm (lãi gộp 12 tháng)" và "Chi phí thật: 25 triệu để chốt 1 trung tâm"                                                                                                                                                                                             |

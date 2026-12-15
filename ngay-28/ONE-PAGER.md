@@ -10,13 +10,13 @@
 ## 2 · Trả theo cái gì
 
 - Value metric: mỗi hội thoại hoàn thành (xong, không chuyển người) · Vì sao: attribution và autonomy trung bình (log đếm được cuộc xong, không chứng minh được đăng ký); thị trường quen trả theo hội thoại (Intercom, Tidio)
-- Chi phí mỗi job: 1.821 đ (đủ 4 lớp, chia 2.100 job hoàn thành) · Sàn: 5.462 đ · Trần: 6.000 đ (70% lương ca tối) · Giá bán: 5.800 đ · Biên lãi gộp: 68,6%
-- Ngưỡng sống còn: containment ≥ 54,9% · Eval hiện tại: 70%
+- Chi phí mỗi job: 1.821 đ (đủ 4 lớp, chia 2.100 job hoàn thành mỗi tháng của 1 trung tâm: 3.000 cuộc × 70%) · Sàn: 5.462 đ (= 3 × chi phí) · Trần: 6.000 đ (70% lương ca tối) · Giá bán: 5.800 đ · Biên lãi gộp: 68,6%
+- Ngưỡng sống còn: containment ≥ 54,9% (dưới mức này biên lãi gộp tụt dưới 60%, chưa phải hoà vốn) · Eval hiện tại: 70%
 
 ## 3 · Gặp khách ở đâu
 
 - Pain moment: 21h + phụ huynh hỏi học phí, muốn đặt học thử + trên Zalo OA, Messenger → Điểm nhúng: khung chat Zalo OA, fanpage của trung tâm
-- Kênh 90 ngày: Sales-led · Ngân sách CAC: 100,3 triệu · Chi phí thật: 25 triệu · Gấp: 4,0 lần (chia 30% cho EduManager tốn 43,8 triệu/năm, biên còn 55,2%)
+- Kênh 90 ngày: Sales-led · Ngân sách CAC: 100,3 triệu mỗi trung tâm (lãi gộp 12 tháng) · Chi phí thật: 25 triệu để chốt 1 trung tâm · Gấp: 4,0 lần (chia 30% cho EduManager tốn 43,8 triệu/năm, biên còn 55,2%)
 - Tháng 1: founder chạy thử 5 trung tâm, ít nhất 3 ký · Tháng 2–3: thêm 1 người bán, lũy kế 15 trung tâm · Tháng 4+: mở rộng khi containment ≥ 65%, không ai bỏ
 
 ## 4 · Vì sao họ tin
