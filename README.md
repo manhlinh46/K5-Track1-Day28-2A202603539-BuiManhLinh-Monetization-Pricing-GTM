@@ -16,6 +16,7 @@ Sáng nay bạn nghe câu chuyện BIVA: sản phẩm chạy tốt, demo ai cũn
 **Hình thức: làm cá nhân.** Mỗi người một repo, tự làm, tự nộp link. Không cần code: cần Excel hoặc Google Sheets, và một công cụ chat AI (ChatGPT, Claude hoặc Gemini, bản miễn phí là đủ) để **phản biện** bài của bạn. Dùng AI thoải mái, miễn là khai trong AI log. Python 3.9+ (không cài thêm thư viện) chỉ dùng để **in tóm tắt số** và **tự kiểm trước khi nộp**. [Xem các chặng và điểm tự kiểm](CHECKPOINTS.md).
 
 **Sau buổi học bạn làm được:**
+
 - xác định ai trả tiền: túi tiền, người duyệt chi, phạm vi việc sản phẩm nhận, và một "job" khách coi là giá trị, đếm được tự động;
 - chọn value metric bằng Attribution × Autonomy, đối chiếu với sản phẩm thật đang bán;
 - tính chi phí mỗi job đủ 4 lớp (API, hạ tầng, HITL, retry), chia cho job **hoàn thành**, rồi ra giá sàn, giá trần, giá bán, biên lãi gộp và ngưỡng sống còn;
@@ -57,16 +58,16 @@ flowchart LR
     T5 --> T6["1:45 Trạm 6<br/>ráp One-Pager"]
 ```
 
-| Giờ | Phần | Bạn làm ra |
-|---|---|---|
-| 0:00–0:10 | Mở đầu · [Bước 0 · Chọn bài](docs/02-ba-bai.md) | README mục 1: bài đã chọn |
-| 0:10–0:25 | [Trạm 1 · Ai trả tiền](docs/03-tram-1-ai-tra-tien.md) | [`ngay-28/1-who-pays.md`](ngay-28/1-who-pays.md) · ô 1 |
-| 0:25–0:40 | [Trạm 2 · Đếm cái gì](docs/04-tram-2-dem-cai-gi.md) | [`ngay-28/2-value-metric.md`](ngay-28/2-value-metric.md) · ô 2 |
-| 0:40–1:10 | [Trạm 3 · Chi phí và giá](docs/05-tram-3-chi-phi-va-gia.md) (trạm nặng nhất) | Tab `cost`, `price`; [`ngay-28/3-cost-price.md`](ngay-28/3-cost-price.md) · ô 2, phần số |
-| 1:10–1:30 | [Trạm 4 · Gặp khách ở đâu](docs/06-tram-4-gap-khach-o-dau.md) | Tab `channel`; [`ngay-28/4-channel.md`](ngay-28/4-channel.md) · ô 3 |
-| 1:30–1:45 | [Trạm 5 · Vì sao họ tin](docs/07-tram-5-vi-sao-ho-tin.md) | [`ngay-28/5-trust.md`](ngay-28/5-trust.md) · ô 4 |
-| 1:45–2:00 | [Trạm 6 · Ráp One-Pager, test người lạ, nộp](docs/08-tram-6-one-pager-va-nop.md) | [`ngay-28/ONE-PAGER.md`](ngay-28/ONE-PAGER.md); README mục 1–2; [`AI_SUPPORT_LOG.md`](ngay-28/AI_SUPPORT_LOG.md) |
-| Trước 23:59 cùng ngày học | Hoàn thiện, tự kiểm, nộp | Link repo trên LMS |
+| Giờ                       | Phần                                                                             | Bạn làm ra                                                                                                       |
+| ------------------------- | -------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| 0:00–0:10                 | Mở đầu · [Bước 0 · Chọn bài](docs/02-ba-bai.md)                                  | README mục 1: bài đã chọn                                                                                        |
+| 0:10–0:25                 | [Trạm 1 · Ai trả tiền](docs/03-tram-1-ai-tra-tien.md)                            | [`ngay-28/1-who-pays.md`](ngay-28/1-who-pays.md) · ô 1                                                           |
+| 0:25–0:40                 | [Trạm 2 · Đếm cái gì](docs/04-tram-2-dem-cai-gi.md)                              | [`ngay-28/2-value-metric.md`](ngay-28/2-value-metric.md) · ô 2                                                   |
+| 0:40–1:10                 | [Trạm 3 · Chi phí và giá](docs/05-tram-3-chi-phi-va-gia.md) (trạm nặng nhất)     | Tab `cost`, `price`; [`ngay-28/3-cost-price.md`](ngay-28/3-cost-price.md) · ô 2, phần số                         |
+| 1:10–1:30                 | [Trạm 4 · Gặp khách ở đâu](docs/06-tram-4-gap-khach-o-dau.md)                    | Tab `channel`; [`ngay-28/4-channel.md`](ngay-28/4-channel.md) · ô 3                                              |
+| 1:30–1:45                 | [Trạm 5 · Vì sao họ tin](docs/07-tram-5-vi-sao-ho-tin.md)                        | [`ngay-28/5-trust.md`](ngay-28/5-trust.md) · ô 4                                                                 |
+| 1:45–2:00                 | [Trạm 6 · Ráp One-Pager, test người lạ, nộp](docs/08-tram-6-one-pager-va-nop.md) | [`ngay-28/ONE-PAGER.md`](ngay-28/ONE-PAGER.md); README mục 1–2; [`AI_SUPPORT_LOG.md`](ngay-28/AI_SUPPORT_LOG.md) |
+| Trước 23:59 cùng ngày học | Hoàn thiện, tự kiểm, nộp                                                         | Link repo trên LMS                                                                                               |
 
 **Bản rút gọn 90 phút** (chỉ khi giảng viên báo): Bước 0 5 phút, Trạm 1 10 phút, Trạm 2 10 phút, Trạm 3 25 phút, Trạm 4 15 phút, Trạm 5 13 phút, Trạm 6 12 phút. Bắt buộc chọn bài A hoặc B; Trạm 2 chỉ cần 1 sản phẩm so sánh; Trạm 4 bỏ prompt; Trạm 5 chỉ cần ba câu trả lời và bảng bộ bằng chứng. **Không bỏ** phép chia cho job hoàn thành và **không bỏ** ngưỡng sống còn. Tự kiểm bằng `python3 scripts/kiem_nop_bai.py --ban-90-phut`.
 
@@ -82,34 +83,34 @@ flowchart LR
 
 ## Cấu trúc repo
 
-| Thư mục, file | Dùng để |
-|---|---|
-| [`README.md`](README.md) | **Mục 1–2** của bài nộp: thông tin người nộp, 3 dòng trả lời nhà đầu tư, test người lạ |
-| [`ngay-28/`](ngay-28/) | Bài làm: file Excel, 6 file `.md` của 6 trạm, AI log |
-| [`docs/`](docs/) | Đề bài, ba bài để chọn, hướng dẫn từng trạm |
-| [`scripts/`](scripts/) | `tom_tat.py` in các số chính trong file Excel; `kiem_nop_bai.py` tự kiểm trước khi nộp |
-| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang điểm · cách nộp · điểm tự kiểm từng chặng |
+| Thư mục, file                                                                              | Dùng để                                                                                |
+| ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------- |
+| [`README.md`](README.md)                                                                   | **Mục 1–2** của bài nộp: thông tin người nộp, 3 dòng trả lời nhà đầu tư, test người lạ |
+| [`ngay-28/`](ngay-28/)                                                                     | Bài làm: file Excel, 6 file `.md` của 6 trạm, AI log                                   |
+| [`docs/`](docs/)                                                                           | Đề bài, ba bài để chọn, hướng dẫn từng trạm                                            |
+| [`scripts/`](scripts/)                                                                     | `tom_tat.py` in các số chính trong file Excel; `kiem_nop_bai.py` tự kiểm trước khi nộp |
+| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang điểm · cách nộp · điểm tự kiểm từng chặng                                        |
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Bùi Mạnh Linh
+- Mã học viên: 2A202603539
+- Lớp: L3A
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets (làm bằng Microsoft Excel, file `ngay-28/3-cost-price.xlsx`)
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả từ quỹ lương ca tối (đang 18 triệu/tháng cho 2 tư vấn viên), theo mỗi hội thoại trợ lý xử lý xong: 5.800đ/job, khoảng 2.100 job tức 12,18 triệu/tháng.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có, chi phí mỗi job hoàn thành 1.821đ đủ 4 lớp nên biên lãi gộp 68,6%, và mô hình chỉ gãy khi containment tụt dưới 54,9% trong khi eval hiện là 70%.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Trợ lý nằm ngay trong Zalo OA của trung tâm lúc phụ huynh nhắn 21h, bán sales-led vì ngân sách CAC 100,3 triệu gấp 4 lần chi phí chốt 25 triệu, và chủ trung tâm tin vì trợ lý chỉ trả lời từ bảng giá họ duyệt, sai thì không tính tiền, hội thoại vẫn nằm trong Zalo OA của họ.
 
-| Phần | Ở đâu |
-|---|---|
-| Trạm 1–5 | [`ngay-28/1-who-pays.md`](ngay-28/1-who-pays.md) đến [`ngay-28/5-trust.md`](ngay-28/5-trust.md) |
-| Phép tính Trạm 3–4 | [`ngay-28/3-cost-price.xlsx`](ngay-28/3-cost-price.xlsx): tab `cost`, `price`, `channel` |
-| Trạm 6 · One-Pager | [`ngay-28/ONE-PAGER.md`](ngay-28/ONE-PAGER.md) |
-| AI log | [`ngay-28/AI_SUPPORT_LOG.md`](ngay-28/AI_SUPPORT_LOG.md) |
+| Phần               | Ở đâu                                                                                           |
+| ------------------ | ----------------------------------------------------------------------------------------------- |
+| Trạm 1–5           | [`ngay-28/1-who-pays.md`](ngay-28/1-who-pays.md) đến [`ngay-28/5-trust.md`](ngay-28/5-trust.md) |
+| Phép tính Trạm 3–4 | [`ngay-28/3-cost-price.xlsx`](ngay-28/3-cost-price.xlsx): tab `cost`, `price`, `channel`        |
+| Trạm 6 · One-Pager | [`ngay-28/ONE-PAGER.md`](ngay-28/ONE-PAGER.md)                                                  |
+| AI log             | [`ngay-28/AI_SUPPORT_LOG.md`](ngay-28/AI_SUPPORT_LOG.md)                                        |
 
 ## 2. Test người lạ
 
@@ -119,5 +120,5 @@ flowchart LR
 - Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
-|---|---|
-| <!-- Điền --> | |
+| ------------------- | ---------------------------- |
+| <!-- Điền -->       |                              |

@@ -1,7 +1,17 @@
 # Nhật ký hỗ trợ AI
 
-Ghi mỗi lần dùng AI: prompt nào, AI nói gì, bạn **Chấp nhận**, **Từ chối** hay **Một phần**, và vì sao. Mọi con số AI đưa ra, đối chiếu lại bằng công thức trong Sheet; phép tính nào lệch thì ghi vào đây. Không trừ điểm vì dùng AI nhiều, chỉ trừ khi khai thiếu hoặc chép nguyên văn AI mà không kiểm. Xem [ví dụ](../docs/08-tram-6-one-pager-va-nop.md#ai-log).
+Ghi mỗi lần dùng AI: prompt nào, AI nói gì, bạn **Chấp nhận**, **Từ chối** hay **Một phần**, và vì sao. Mọi con số AI đưa ra, đối chiếu lại bằng công thức trong Sheet; phép tính nào lệch thì ghi vào đây. Xem [ví dụ](../docs/08-tram-6-one-pager-va-nop.md#ai-log).
+
+Công cụ: Claude Code (Claude Opus 5.5) trong VS Code, dùng để đọc đề, soạn nháp từng trạm, ghi công thức vào file Excel và chạy script kiểm. Tôi duyệt từng trạm trước khi sang trạm sau.
 
 | Prompt | AI nói | Quyết định | Vì sao |
 |---|---|---|---|
-| <!-- Điền --> | | | |
+| Trạm 1: soạn hai câu định vị và định nghĩa job cho bài A | Chọn câu B "tư vấn viên trực tin nhắn buổi tối", túi nhân sự, bị so với 2 × 9 triệu; job = hội thoại trợ lý trả lời xong, không chuyển người, không bị xin gặp người trong 24 giờ | Chấp nhận | Túi nhân sự có sẵn 18 triệu/tháng và chủ trung tâm là người ký; job đếm tự động được bằng log, ra 2.100 job khớp cost!B8 |
+| Trạm 2: tra giá sản phẩm thật (AI mở trang giá Intercom và Tidio) | Intercom Fin 0,99 USD / outcome; Tidio Starter 33 USD/tháng cho 50 hội thoại, nhưng AI không chắc giá đó là chế độ có Lyro hay chỉ người trả lời | Một phần | Ghi giá kèm định nghĩa đơn vị và ngày tra; không dùng giá Tidio để đặt giá của tôi vì chưa rõ chế độ; tôi tự mở lại 2 link để kiểm |
+| Trạm 2: dùng một chatbot Việt Nam (Fchat, Bizfly Chat, Subiz, Harafunnel) làm sản phẩm so sánh | AI thử 4 trang giá: lỗi 404, 522, mất kết nối hoặc phải đăng nhập, không lấy được giá | Từ chối | Không ghi giá mà chưa ai xem được trên trang thật; dùng Intercom và Tidio có trang giá công khai |
+| Trạm 3: ghi đầu vào và công thức vào 3-cost-price.xlsx qua COM | Lần đầu lệnh COM chạy vào WPS Spreadsheets (máy đăng ký WPS thay Excel): ghi lỗi một nửa mà vẫn lưu file | Từ chối | Khôi phục file gốc bằng git, làm lại bằng Microsoft Excel 16; kiểm bằng tom_tat.py và kiem_nop_bai.py: 15 ô tự kiểm cost, price báo Đạt, ô xanh dương đều là công thức |
+| Trạm 3: chi phí mỗi job và cache | Không cache 0,05 USD, có cache 0,0258 USD (tiết kiệm 48,4%), chi phí mỗi job hoàn thành 1.821 đ, chia nhầm cho job thử thì thấp hơn 30% | Chấp nhận | Tự tính lại token: (8 × 5.000 × 1 + 8 × 250 × 5) ÷ 1 triệu = 0,05 USD; có cache: 0,005 + 0,0028 + 0,008 + 0,01 = 0,0258 USD; khớp cost!B19, B20 |
+| Trạm 3: biến thể HITL | Nếu chọn B (nhận ca chuyển người), tổng lên 9.223.392 đ, chi phí mỗi job 4.392 đ, giá sàn khoảng 13.177 đ, cao hơn trần 6.000 đ | Chấp nhận | Kiểm lại: 3.823.392 + 900 × 6 ÷ 60 × 60.000 = 9.223.392; chọn A vì đề bài A để ca khó cho tư vấn viên của trung tâm |
+| Trạm 3: giá bán | Đề xuất 5.800 đ/job, nằm giữa sàn 5.462 đ và trần 6.000 đ, biên 68,6% | Một phần | Giữ 5.800 đ vì vẫn để trung tâm tiết kiệm 5,8 triệu/tháng, nhưng ghi là giả định: hành lang chỉ rộng 538 đ, phải kiểm khi phỏng vấn chủ trung tâm tháng 1 |
+| Trạm 4: chọn kênh, AI nêu phương án partner-led qua EduManager (30% doanh thu, 1.200 trung tâm) | Partner-led mở được 1.200 trung tâm nhanh hơn | Từ chối | Số trong file nói ngược lại: chia 30% tốn 43,8 triệu/trung tâm/năm (channel!H13), đắt hơn người đi bán 25 triệu, biên còn 55,2% (channel!B18); chọn sales-led, chỉ xét EduManager từ tháng 4 với mức chia ≤ 20% |
+| Trạm 5: soát lỗ hổng trước khi ráp trang | Câu định vị nói "thay ca tối" nhưng khoảng 405 ca chuyển người buổi tối vẫn cần người | Chấp nhận | Thêm dòng phạm vi: ca chuyển người tối được trả lời trước 9h sáng hôm sau hoặc trung tâm giữ 1 người trực; giải thích luôn vì sao trần chỉ lấy 70% lương |
