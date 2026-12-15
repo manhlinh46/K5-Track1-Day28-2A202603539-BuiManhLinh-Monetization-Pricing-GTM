@@ -97,7 +97,7 @@ flowchart LR
 - Mã học viên: 2A202603539
 - Lớp: L3A
 - Bài đã chọn: A · Trợ lý tư vấn buổi tối
-- Link Google Sheet (quyền xem): Không dùng Google Sheets (làm bằng Microsoft Excel, file `ngay-28/3-cost-price.xlsx`)
+- Link Google Sheet (quyền xem): https://docs.google.com/spreadsheets/d/1HDXO8M8WvlrHlqI9Kqycuus5y8lybgg1/edit?usp=sharing&rtpof=true&sd=true (Hoặc xem bằng Microsoft Excel, file `ngay-28/3-cost-price.xlsx`)
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
